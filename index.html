@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movilidad urbana en Valencia: bicicleta, Cercanías y trayectos a pie | Mateo Navarro</title>
+  <meta name="description" content="Guía práctica de movilidad cotidiana en Valencia y su área metropolitana: cómo combinar carril bici, Cercanías y recorridos a pie con seguridad y ahorro de tiempo.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Mateo Navarro">
+  <link rel="canonical" href="https://mateonavarro-es41.github.io/">
+  <style>
+    :root {
+      --arena: #f6f2eb;
+      --papel: #ffffff;
+      --pizarra: #1f3a4d;
+      --terracota: #9e472a;
+      --tinta: #1e2429;
+      --suave: #525d66;
+      --borde: #dfd6c9;
+      --fondo-suave: #f0ebe2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--arena);
+      color: var(--tinta);
+      font-family: "Trebuchet MS", Verdana, sans-serif;
+      font-size: 15.5px;
+      line-height: 1.7;
+    }
+    header.mov-cabecera {
+      background: var(--pizarra);
+      color: #f7f4ef;
+      padding: 1.4rem 1.25rem;
+      border-bottom: 4px solid var(--terracota);
+    }
+    .mov-cabecera-interior {
+      max-width: 870px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
+    }
+    .mov-firma {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .mov-metadato {
+      font-size: 0.83rem;
+      color: #d6dfe6;
+    }
+    main.mov-principal {
+      max-width: 870px;
+      margin: 2rem auto 2.5rem;
+      padding: 0 1.25rem;
+    }
+    article.mov-hoja {
+      background: var(--papel);
+      border: 1px solid var(--borde);
+      padding: 2.1rem 2.25rem;
+    }
+    @media (max-width: 640px) {
+      article.mov-hoja {
+        padding: 1.4rem 1.15rem;
+      }
+    }
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--pizarra);
+    }
+    h1 {
+      margin: 0 0 1rem;
+      font-size: 1.84rem;
+      line-height: 1.25;
+    }
+    h2 {
+      margin: 1.85rem 0 0.7rem;
+      font-size: 1.28rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 2px solid var(--fondo-suave);
+    }
+    .mov-clave {
+      background: var(--fondo-suave);
+      border-left: 4px solid var(--terracota);
+      padding: 0.95rem 1.15rem;
+      margin: 1.1rem 0 1.5rem;
+      font-size: 0.94rem;
+    }
+    .mov-rejilla {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(178px, 1fr));
+      gap: 0.9rem;
+      margin: 1.15rem 0 1.55rem;
+    }
+    .mov-ficha {
+      border: 1px solid var(--borde);
+      background: #fcfaf6;
+      padding: 0.92rem;
+    }
+    .mov-etiqueta {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--terracota);
+    }
+    .mov-ficha h3 {
+      margin: 0.28rem 0 0.4rem;
+      font-size: 0.99rem;
+    }
+    .mov-ficha p {
+      margin: 0;
+      font-size: 0.87rem;
+      color: var(--suave);
+    }
+    .mov-lista-caja {
+      border: 1px solid var(--borde);
+      background: #faf7f2;
+      padding: 1rem 1.25rem;
+      margin: 1.2rem 0;
+    }
+    .mov-lista-caja ul {
+      margin: 0.4rem 0 0;
+      padding-left: 1.2rem;
+    }
+    .mov-lista-caja li {
+      margin-bottom: 0.48rem;
+    }
+    .mov-autor {
+      margin-top: 2rem;
+      padding: 1.15rem 1.25rem;
+      background: var(--fondo-suave);
+      border-top: 3px solid var(--pizarra);
+      font-size: 0.9rem;
+      color: var(--suave);
+    }
+    .mov-autor h2 {
+      margin: 0 0 0.45rem;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.05rem;
+    }
+    footer.mov-pie {
+      max-width: 870px;
+      margin: 0 auto 2.4rem;
+      padding: 0 1.25rem;
+      font-size: 0.82rem;
+      color: var(--suave);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    a {
+      color: var(--terracota);
+      font-weight: 700;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Movilidad urbana en Valencia: combinar bicicleta, Cercanías y trayectos a pie en el día a día",
+    "description": "Guía práctica para organizar los desplazamientos diarios en Valencia y su área metropolitana combinando carril bici, tren de Cercanías y recorridos a pie.",
+    "inLanguage": "es-ES",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "author": {
+      "@type": "Person",
+      "name": "Mateo Navarro",
+      "jobTitle": "Redactor independiente de notas prácticas sobre vida cotidiana en España",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Valencia, España"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="mov-cabecera">
+    <div class="mov-cabecera-interior">
+      <div class="mov-firma">Cuaderno de Movilidad Urbana</div>
+      <div class="mov-metadato">Valencia, España | 2026-12-05 | Transporte cotidiano</div>
+    </div>
+  </header>
+
+  <main class="mov-principal">
+    <article class="mov-hoja">
+      <h1>Movilidad urbana en Valencia: combinar bicicleta, Cercanías y trayectos a pie en el día a día</h1>
+
+      <div class="mov-clave">
+        <strong>Idea principal:</strong> en una ciudad llana y de clima suave como Valencia, sustituir los desplazamientos cortos en coche por una combinación de bicicleta urbana, Cercanías y caminatas de quince minutos reduce la incertidumbre de los atascos y devuelve previsibilidad a la jornada laboral.
+      </div>
+
+      <p>Quien se mueve a diario entre los barrios de Valencia y los municipios cercanos sabe que el problema rara vez es la distancia en kilómetros, sino la variabilidad del tiempo puerta a puerta. Un trayecto de seis kilómetros en hora punta puede durar doce minutos o cuarenta según un cruce bloqueado o la búsqueda de aparcamiento. Reorganizar la semana con criterios intermodales permite ganar serenidad sin depender de un único medio de transporte.</p>
+
+      <h2>1. Por qué la intermodalidad funciona tan bien en el área de Valencia</h2>
+      <p>La combinación de relieve prácticamente plano, red extensa de carriles bici segregados y eje verde del antiguo cauce del Turia facilita desplazamientos urbanos constantes durante casi todo el año. Para quienes residen en localidades del cinturón metropolitano o viajan hacia comarcas vecinas, consultar con regularidad los horarios y condiciones de transporte de bicicletas en <a href="https://www.renfe.com/" rel="noopener noreferrer">Renfe</a> ayuda a enlazar el tren de Cercanías con un tramo corto a pie o en bici plegable.</p>
+      <p>Los indicadores de movilidad y estructura territorial publicados por el <a href="https://www.ine.es/" rel="noopener noreferrer">Instituto Nacional de Estadística (INE)</a> reflejan el peso que mantienen los desplazamientos obligados por trabajo y estudios en las áreas metropolitanas españolas. Reducir incluso tres trayectos semanales en vehículo privado tiene un efecto perceptible tanto en el gasto mensual de combustible como en el cansancio acumulado al final de la tarde.</p>
+
+      <h2>2. Cuatro criterios prácticos para elegir el medio en cada trayecto</h2>
+      <div class="mov-rejilla">
+        <div class="mov-ficha">
+          <div class="mov-etiqueta">Hasta 2 km</div>
+          <h3>Recorrido a pie</h3>
+          <p>En menos de veinticinco minutos se evita cualquier espera, se despeja la cabeza y no hace falta aparcar ni atar la bici.</p>
+        </div>
+        <div class="mov-ficha">
+          <div class="mov-etiqueta">De 2 a 8 km</div>
+          <h3>Bicicleta urbana</h3>
+          <p>El carril bici continuo ofrece tiempos casi idénticos todos los días, siempre con luces operativas y candado rígido en U.</p>
+        </div>
+        <div class="mov-ficha">
+          <div class="mov-etiqueta">Área metropolitana</div>
+          <h3>Cercanías y enlace</h3>
+          <p>Combinar tren regional o de cercanías con diez minutos a pie convierte el desplazamiento en un rato útil de lectura.</p>
+        </div>
+        <div class="mov-ficha">
+          <div class="mov-etiqueta">Lluvia o carga</div>
+          <h3>Plan B previsto</h3>
+          <p>Tener clara una alternativa de autobús o metro evita improvisar salidas con prisas cuando cambia el tiempo mediterráneo.</p>
+        </div>
+      </div>
+
+      <h2>3. Seguridad vial y hábitos de mantenimiento básico</h2>
+      <p>Circular en bicicleta o desplazarse a pie con tranquilidad exige respetar de forma constante las normas básicas de convivencia y visibilidad. Las guías de seguridad vial difundidas por la <a href="https://www.dgt.es/" rel="noopener noreferrer">Dirección General de Tráfico (DGT)</a> recuerdan la importancia de hacerse visible al anochecer, señalizar cada giro con antelación y moderar la velocidad en intersecciones compartidas con peatones.</p>
+      <div class="mov-lista-caja">
+        <ul>
+          <li>Revisar cada quince días la presión de las ruedas, el estado de las zapatas de freno y la carga de las luces delantera blanca y trasera roja.</li>
+          <li>Llevar un chubasquero ligero doblado en la mochila entre octubre y abril para no alterar la rutina ante una lluvia breve.</li>
+          <li>Probar el itinerario completo un sábado por la mañana antes de usarlo un lunes laboral, midiendo el tiempo real en semáforos y estaciones.</li>
+        </ul>
+      </div>
+      <p>Con estos ajustes sencillos, moverse por Valencia deja de sentirse como una carrera contra el reloj y pasa a formar parte de una rutina diaria más ordenada, económica y previsible durante todo el año.</p>
+
+      <section class="mov-autor">
+        <h2>Sobre el autor</h2>
+        <p><strong>Mateo Navarro</strong> redacta desde Valencia (Comunidad Valenciana, España) notas prácticas sobre movilidad cotidiana, vivienda eficiente, cultura, naturaleza cercana y hábitos digitales. Contenido estrictamente informativo.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="mov-pie">
+    <span>Mateo Navarro | Valencia, España</span>
+    <span>Cuaderno independiente: Movilidad urbana y transporte cotidiano</span>
+  </footer>
+</body>
+</html>
