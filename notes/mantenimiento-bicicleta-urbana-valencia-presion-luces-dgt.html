@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mantenimiento práctico de la bicicleta urbana en Valencia: presión, transmisión, luces y seguridad DGT | Mateo Navarro</title>
+  <meta name="description" content="Guía práctica para mantener una bicicleta urbana en Valencia: presión de neumáticos, limpieza de transmisión, frenos, luces obligatorias y normas de la DGT.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Mateo Navarro">
+  <link rel="canonical" href="https://mateonavarro-es41.github.io/notes/mantenimiento-bicicleta-urbana-valencia-presion-luces-dgt.html">
+  <style>
+    :root {
+      --arena: #f6f2eb;
+      --papel: #ffffff;
+      --pizarra: #1f3a4d;
+      --terracota: #9e472a;
+      --tinta: #1e2429;
+      --suave: #525d66;
+      --borde: #dfd6c9;
+      --fondo-suave: #f0ebe2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--arena);
+      color: var(--tinta);
+      font-family: "Trebuchet MS", Verdana, sans-serif;
+      font-size: 15.5px;
+      line-height: 1.7;
+    }
+    header.mov-cabecera {
+      background: var(--pizarra);
+      color: #f7f4ef;
+      padding: 1.4rem 1.25rem;
+      border-bottom: 4px solid var(--terracota);
+    }
+    .mov-cabecera-interior {
+      max-width: 870px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
+    }
+    .mov-firma {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: #f7f4ef;
+      text-decoration: none;
+    }
+    .mov-volver {
+      font-size: 0.85rem;
+      color: #f1cf9b;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    main.mov-principal {
+      max-width: 870px;
+      margin: 2rem auto 2.5rem;
+      padding: 0 1.25rem;
+    }
+    article.mov-hoja {
+      background: var(--papel);
+      border: 1px solid var(--borde);
+      padding: 2.1rem 2.25rem;
+    }
+    @media (max-width: 640px) {
+      article.mov-hoja {
+        padding: 1.4rem 1.15rem;
+      }
+    }
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--pizarra);
+    }
+    h1 {
+      margin: 0 0 1rem;
+      font-size: 1.84rem;
+      line-height: 1.25;
+    }
+    h2 {
+      margin: 1.85rem 0 0.7rem;
+      font-size: 1.28rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 2px solid var(--fondo-suave);
+    }
+    .mov-clave {
+      background: var(--fondo-suave);
+      border-left: 4px solid var(--terracota);
+      padding: 0.95rem 1.15rem;
+      margin: 1.1rem 0 1.5rem;
+      font-size: 0.94rem;
+    }
+    table.mov-tabla {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.15rem 0 1.55rem;
+      font-size: 0.9rem;
+    }
+    table.mov-tabla th,
+    table.mov-tabla td {
+      border: 1px solid var(--borde);
+      padding: 0.62rem 0.75rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    table.mov-tabla th {
+      background: var(--fondo-suave);
+      color: var(--pizarra);
+    }
+    .mov-rejilla {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 0.9rem;
+      margin: 1.15rem 0 1.55rem;
+    }
+    .mov-ficha {
+      border: 1px solid var(--borde);
+      background: #fcfaf6;
+      padding: 0.92rem;
+    }
+    .mov-etiqueta {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--terracota);
+    }
+    .mov-ficha h3 {
+      margin: 0.28rem 0 0.4rem;
+      font-size: 0.99rem;
+    }
+    .mov-ficha p {
+      margin: 0;
+      font-size: 0.87rem;
+      color: var(--suave);
+    }
+    .mov-lista-caja {
+      border: 1px solid var(--borde);
+      background: #faf7f2;
+      padding: 1rem 1.25rem;
+      margin: 1.2rem 0;
+    }
+    .mov-lista-caja ul {
+      margin: 0.4rem 0 0;
+      padding-left: 1.2rem;
+    }
+    .mov-lista-caja li {
+      margin-bottom: 0.48rem;
+    }
+    .mov-autor {
+      margin-top: 2rem;
+      padding: 1.15rem 1.25rem;
+      background: var(--fondo-suave);
+      border-top: 3px solid var(--pizarra);
+      font-size: 0.9rem;
+      color: var(--suave);
+    }
+    .mov-autor h2 {
+      margin: 0 0 0.45rem;
+      border-bottom: none;
+      padding-bottom: 0;
+      font-size: 1.05rem;
+    }
+    footer.mov-pie {
+      max-width: 870px;
+      margin: 0 auto 2.4rem;
+      padding: 0 1.25rem;
+      font-size: 0.82rem;
+      color: var(--suave);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    a {
+      color: var(--terracota);
+      font-weight: 700;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Mantenimiento práctico de la bicicleta urbana en Valencia: presión, transmisión, luces y seguridad DGT",
+    "description": "Guía práctica para mantener una bicicleta urbana en Valencia: presión de neumáticos, limpieza de transmisión, frenos, luces obligatorias y normas de la DGT.",
+    "inLanguage": "es-ES",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "author": {
+      "@type": "Person",
+      "name": "Mateo Navarro",
+      "jobTitle": "Redactor independiente de notas prácticas sobre vida cotidiana en España",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Valencia, España"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="mov-cabecera">
+    <div class="mov-cabecera-interior">
+      <a class="mov-firma" href="/">Cuaderno de Movilidad Urbana</a>
+      <a class="mov-volver" href="/">Volver al inicio</a>
+    </div>
+  </header>
+
+  <main class="mov-principal">
+    <article class="mov-hoja">
+      <h1>Mantenimiento práctico de la bicicleta urbana en Valencia: presión, transmisión, luces y seguridad DGT</h1>
+
+      <div class="mov-clave">
+        <strong>Idea clave:</strong> dedicar diez minutos cada dos semanas a revisar la presión de las ruedas, limpiar la cadena, ajustar los frenos y comprobar las luces evita la inmensa mayoría de pinchazos, ruidos mecánicos y sustos nocturnos en los carriles bici de Valencia.
+      </div>
+
+      <p>Una bicicleta que se utiliza cinco días por semana para ir al trabajo, hacer recados por el barrio o cruzar el jardín del Turia no necesita piezas de competición ni visitas constantes al taller. Sin embargo, el clima costero de Valencia combina polvo fino en los meses secos con humedad ambiental elevada cerca del mar, dos factores que aceleran el desgaste de la transmisión y reducen la eficacia de los frenos cuando la bici pasa meses sin una revisión mínima.</p>
+
+      <h2>1. Presión de neumáticos y cuidado básico de la transmisión</h2>
+      <p>Rodar con las ruedas bajas de aire es la causa más frecuente de pinchazos por llantazo al subir un bordillo rebajado y obliga a pedalear con bastante más esfuerzo del necesario. En el flanco de cada cubierta aparece indicado el intervalo de presión recomendado en bares o PSI. Disponer en casa de una bomba de pie con manómetro permite ajustar ambas ruedas en menos de dos minutos cada quince días y comprobar al paso si hay cristales pequeños incrustados en la banda de rodadura.</p>
+      <p>En la transmisión, el error habitual consiste en añadir aceite sobre una cadena ya cubierta de grasa negra y arena. Esa pasta abrasiva desgasta piñones y platos con rapidez. Basta con pasar un trapo seco tras una semana húmeda o desengrasar suavemente la cadena una vez al mes, secarla bien y aplicar una gota pequeña de lubricante para clima seco en cada eslabón, retirando después cualquier exceso con un paño limpio para que no atrape polvo del asfalto.</p>
+
+      <table class="mov-tabla">
+        <thead>
+          <tr>
+            <th>Elemento de la bici</th>
+            <th>Frecuencia orientativa</th>
+            <th>Comprobación rápida en casa</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Neumáticos y válvulas</td>
+            <td>Cada 15 días</td>
+            <td>Ajustar a la presión marcada en el lateral y revisar cortes o desgaste</td>
+          </tr>
+          <tr>
+            <td>Cadena y cambios</td>
+            <td>Una vez al mes</td>
+            <td>Limpiar suciedad superficial, lubricar sin exceso y probar el cambio suave</td>
+          </tr>
+          <tr>
+            <td>Frenos delantero y trasero</td>
+            <td>Cada 15 días</td>
+            <td>Verificar que las manetas no toquen el manillar y revisar zapatas o pastillas</td>
+          </tr>
+          <tr>
+            <td>Luces, timbre y tornillería</td>
+            <td>Cada semana en invierno</td>
+            <td>Recargar baterías USB, confirmar haz fijo y comprobar holguras en potencia y sillín</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>2. Iluminación, timbre y normas esenciales de seguridad vial</h2>
+      <p>Durante diciembre y enero anochece temprano y buena parte de los trayectos de vuelta a casa se realizan ya sin luz natural. Las recomendaciones y normas de circulación ciclista publicadas por la <a href="https://www.dgt.es/" rel="noopener noreferrer">Dirección General de Tráfico (DGT)</a> recuerdan que toda bicicleta debe equipar dos sistemas de freno independientes, timbre en buen estado y alumbrado completo cuando se circula entre el ocaso y la salida del sol, en pasos subterráneos o con visibilidad reducida.</p>
+      <div class="mov-rejilla">
+        <div class="mov-ficha">
+          <div class="mov-etiqueta">Delante</div>
+          <h3>Luz blanca fija</h3>
+          <p>Permite ver irregularidades del pavimento y hace visible la bicicleta frente a vehículos que se incorporan en cruces.</p>
+        </div>
+        <div class="mov-ficha">
+          <div class="mov-etiqueta">Detrás</div>
+          <h3>Luz roja y catadióptrico</h3>
+          <p>La luz trasera roja se complementa con un catadióptrico rojo no triangular obligatorio incluso si se agota la batería.</p>
+        </div>
+        <div class="mov-ficha">
+          <div class="mov-etiqueta">Convivencia</div>
+          <h3>Timbre y sin auriculares</h3>
+          <p>El timbre avisa con respeto en cruces compartidos; circular usando auriculares o el móvil en la mano está prohibido.</p>
+        </div>
+      </div>
+      <p>Conviene recordar también que el casco es obligatorio en ciudad para menores de dieciséis años y recomendable para cualquier adulto, además de obligatorio en vías interurbanas. En el plano del uso cotidiano del transporte, los datos territoriales y de movilidad difundidos por el <a href="https://www.ine.es/" rel="noopener noreferrer">Instituto Nacional de Estadística (INE)</a> subrayan el peso de los desplazamientos diarios dentro de las áreas urbanas, donde mantener la bici a punto convierte un medio económico en una opción fiable todo el año.</p>
+
+      <h2>3. Pequeño lote de herramientas para resolver imprevistos</h2>
+      <div class="mov-lista-caja">
+        <ul>
+          <li>Bomba de pie con manómetro en casa y minibomba ligera con desmontables y cámara de repuesto si el trayecto supera los seis kilómetros.</li>
+          <li>Multiherramienta básica con llaves Allen de 4, 5 y 6 milímetros para reapretar portabultos, guardabarros o manetas tras un bache.</li>
+          <li>Paño de algodón dedicado solo a la bici, desengrasante suave y un cable corto para recargar las luces desmontables en cuanto llegues a casa.</li>
+          <li>Una revisión anual en taller local para centrar ruedas, revisar cables de freno y comprobar el estiramiento de la cadena antes de que dañe los piñones.</li>
+        </ul>
+      </div>
+      <p>Con esta rutina breve y ordenada, la bicicleta urbana responde con suavidad en cada semáforo, frena con seguridad incluso sobre suelo húmedo y mantiene el coste anual de mantenimiento en cifras muy contenidas.</p>
+
+      <section class="mov-autor">
+        <h2>Sobre el autor</h2>
+        <p><strong>Mateo Navarro</strong> redacta desde Valencia notas prácticas sobre movilidad urbana, vivienda y vida cotidiana en España. Consulta la guía de desplazamientos intermodales en la <a href="/">página de inicio</a>.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="mov-pie">
+    <span>Mateo Navarro | Valencia, España</span>
+    <span><a href="/">Inicio</a> | 2026-12-14</span>
+  </footer>
+</body>
+</html>
